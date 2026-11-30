@@ -20,3 +20,7 @@ The script updates automatically from this repo.
 Report bugs or ask for features in [Issues](https://github.com/wolfyrion/steam-ownership-highlighter/issues).
 
 More scripts: [wolfyrion/tampermonkey-scripts](https://github.com/wolfyrion/tampermonkey-scripts)
+
+## Support
+
+If you find this useful, you can support my work on [Ko-fi](https://ko-fi.com/wolfyrion).
